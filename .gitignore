@@ -1,0 +1,17 @@
+# Python virtual environments
+.venv/
+venv/
+ENV/
+env/
+__pycache__/
+*.pyc
+
+# Node dependencies (frontend)
+frontend/node_modules/
+
+# Local configuration & IDEs
+.vscode/
+.DS_Store
+
+# Static data generated locally (if any)
+backend/data/
